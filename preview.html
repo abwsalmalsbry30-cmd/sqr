@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adventure Tourism Preview</title>
+    <style>
+        body { margin: 0; padding: 20px; font-family: Arial; background: #f5f5f5; }
+        .preview-container { max-width: 1400px; margin: 0 auto; }
+        .nav-buttons { margin-bottom: 20px; }
+        .nav-buttons button { 
+            padding: 10px 20px; 
+            margin-right: 10px; 
+            background: #2c5f4f; 
+            color: white; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .nav-buttons button:hover { background: #1a3d2f; }
+        iframe { 
+            width: 100%; 
+            height: 800px; 
+            border: 2px solid #ddd; 
+            border-radius: 8px;
+            background: white;
+        }
+        .info { 
+            background: white; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="preview-container">
+        <div class="info">
+            <h1>🏔️ Adventure Tourism Website - Live Preview</h1>
+            <p>✅ All colors are now properly loaded! Your CSS file is correctly linked in the <code>css/</code> folder.</p>
+        </div>
+        <div class="nav-buttons">
+            <button onclick="loadPage('index.html')">🏠 Home</button>
+            <button onclick="loadPage('editorial.html')">📰 Editorial</button>
+            <button onclick="loadPage('newsfeed.html')">📡 News Feed</button>
+            <button onclick="loadPage('forum.html')">💬 Forum</button>
+        </div>
+        <iframe id="preview-frame" src="index.html"></iframe>
+    </div>
+    <script>
+        function loadPage(page) {
+            document.getElementById('preview-frame').src = page;
+        }
+    </script>
+</body>
+</html>
